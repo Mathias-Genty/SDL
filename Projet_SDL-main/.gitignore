@@ -1,0 +1,25 @@
+# Visual Studio
+.vs/
+/x64/
+/x86/
+/ARM64/
+/BaseProjectSDL-V3.4.20/x64/
+/BaseProjectSDL-V3.4.20/x86/
+/BaseProjectSDL-V3.4.20/ARM64/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.bak
+*.obj
+*.pch
+*.ipch
+*.ilk
+*.idb
+*.tlog
+*.log
+*.recipe
+*.iobj
+*.ipdb
+
+# Dépôt imbriqué vide
+/Projet_SDL/
